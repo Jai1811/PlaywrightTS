@@ -1,6 +1,15 @@
 import { defineConfig, devices } from '@playwright/test';
 
+
+// dotenv.config({
+//   path:`./env/.env.${process.env.TESTENV}`
+// })
+
 export default defineConfig({
+  //to execute test based on tags
+  // grep: /API/,
+  //to skip the test with specific tags
+  //grepInvert:/API/,
   // globalSetup: './global-setup-not-recommended.ts',
   testDir: './tests',
   /* Run tests in files in parallel */
@@ -24,7 +33,10 @@ export default defineConfig({
   },
 
   /* Reporter to use. See https://playwright.dev/docs/test-reporters */
-  reporter: [['html',{open:'never', outputFolder:'./testReports'}]],
+  // reporter: [['list'], ['line'], ['dot'], ['blob'], ['json', { outputFile: './testReports/results.json' }],
+  //   ['html', { open: 'never', outputFile: './testReports' }], ['junit', { outputFile: './testReports/results.xml' }]],
+  // reporter:process.env.CI?'dot':'list' //for CI
+  reporter: [['html', { open: 'never', outputFile: './testReports' }]]
 
   /* Shared settings for all the projects below. See https://playwright.dev/docs/api/class-testoptions. */
   use: {
@@ -42,14 +54,14 @@ export default defineConfig({
 
   /* Configure projects for major browsers */
   projects: [
-    {
-      name: 'setup',
-      testMatch: '**/*.setup.ts'
-      // testMatch: "global.setup.ts" //better to provide a reg here since there can be lots of setup files
-    },
+    // {
+    //   name: 'setup',
+    //   testMatch: '**/*.setup.ts'
+    //   // testMatch: "global.setup.ts" //better to provide a reg here since there can be lots of setup files
+    // },
     {
       name: 'chromium',
-      dependencies:['setup'],
+      // dependencies:['setup'],
       use: {
         ...devices['Desktop Chrome'],
         storageState: './playwright/.auth/auth.json'
@@ -57,7 +69,7 @@ export default defineConfig({
     },
     {
       name: 'firefox',
-      dependencies: ['setup'],
+      // dependencies: ['setup'],
       use: {
         ...devices['Desktop Firefox'],
         storageState: './playwright/.auth/auth.json'

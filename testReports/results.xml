@@ -1,0 +1,30 @@
+<testsuites id="" name="" tests="2" failures="0" skipped="0" errors="0" time="4.334314">
+<testsuite name="testnewenv.spec.ts" timestamp="2026-05-18T21:54:12.676Z" hostname="chromium" tests="1" failures="0" skipped="0" time="1.403" errors="0">
+<testcase name="Handle Mutiple Env" classname="testnewenv.spec.ts" time="1.403">
+<system-out>
+<![CDATA[[90mundefined[39m
+
+[[ATTACHMENT|../test-results/testnewenv-Handle-Mutiple-Env-chromium/test-finished-1.png]]
+
+[[ATTACHMENT|../test-results/testnewenv-Handle-Mutiple-Env-chromium/video.webm]]
+
+[[ATTACHMENT|../test-results/testnewenv-Handle-Mutiple-Env-chromium/trace.zip]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="testnewenv.spec.ts" timestamp="2026-05-18T21:54:12.676Z" hostname="firefox" tests="1" failures="0" skipped="0" time="2.397" errors="0">
+<testcase name="Handle Mutiple Env" classname="testnewenv.spec.ts" time="2.397">
+<system-out>
+<![CDATA[[90mundefined[39m
+
+[[ATTACHMENT|../test-results/testnewenv-Handle-Mutiple-Env-firefox/test-finished-1.png]]
+
+[[ATTACHMENT|../test-results/testnewenv-Handle-Mutiple-Env-firefox/video.webm]]
+
+[[ATTACHMENT|../test-results/testnewenv-Handle-Mutiple-Env-firefox/trace.zip]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+</testsuites>
